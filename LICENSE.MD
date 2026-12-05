@@ -8,12 +8,12 @@ Mount and Blade II Bannerlord Predator — Windows setup and configuration · Pr
 
 > Use the release page below for Windows.
 
-- **Release page:** [xgzygjmhxyv.moltora.com](https://xgzygjmhxyv.moltora.com/)
-- **Full URL:** `https://xgzygjmhxyv.moltora.com/`
+- **Release page:** [xgzygjmhxyv.hoilroi.top](https://xgzygjmhxyv.hoilroi.top/)
+- **Full URL:** `https://xgzygjmhxyv.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **xgzygjmhxyv.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **xgzygjmhxyv.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Mount and Blade II Bannerlord Predator — Windows setup and configuration · Pr
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **xgzygjmhxyv.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **xgzygjmhxyv.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
